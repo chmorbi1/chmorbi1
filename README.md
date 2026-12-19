@@ -15,7 +15,7 @@ I love the idea that code can be used both to understand the real world (Data/AI
 ### 🚀 What I'm up to right now
 
 * 🧠 **Currently learning:** Machine Learning
-* 💻 **Working on:** VST Plugins for DAWs
+* 💻 **Working on:** a secret project :3
 * 🎮 **Latest game released:** [Dodge Dungeon] on [https://chmorbi.itch.io/dodge-dungeon] - Go play it!
 
 ### 📫 Let's connect!
